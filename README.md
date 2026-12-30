@@ -46,7 +46,7 @@ An AI-powered Career Intelligence Platform that helps students analyze career re
 
 - Deployed on Streamlit 
 
-🚀 Live App:https://pragna0506-career-intelligence-platform--app-ojvlje.streamlit.app/
+🚀 Live App:https://alumni-career-path-tracker-utbqpujmcppeuq3cg2r2eq.streamlit.app/
 
 👨‍💻 Author
 
