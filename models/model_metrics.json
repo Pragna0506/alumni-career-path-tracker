@@ -1,0 +1,94 @@
+{
+  "scikit_learn_version": "1.8.0",
+  "models": {
+    "salary_model": {
+      "target": "Starting_Salary",
+      "features": [
+        "Age",
+        "Gender",
+        "High_School_GPA",
+        "SAT_Score",
+        "University_GPA",
+        "Field_of_Study",
+        "Internships_Completed",
+        "Projects_Completed",
+        "Certifications",
+        "Soft_Skills_Score",
+        "Networking_Score",
+        "Job_Offers",
+        "Current_Job_Level",
+        "Work_Life_Balance"
+      ],
+      "kind": "regression",
+      "test_rows": 80,
+      "MAE": 1651.1092703558702,
+      "RMSE": 2627.317003764859,
+      "R2": 0.9926632832755972
+    },
+    "promotion_model": {
+      "target": "Years_to_Promotion",
+      "features": [
+        "Age",
+        "Gender",
+        "University_GPA",
+        "Field_of_Study",
+        "Internships_Completed",
+        "Projects_Completed",
+        "Certifications",
+        "Soft_Skills_Score",
+        "Networking_Score",
+        "Current_Job_Level",
+        "Work_Life_Balance",
+        "Starting_Salary"
+      ],
+      "kind": "regression",
+      "test_rows": 80,
+      "MAE": 0.02677721560846552,
+      "RMSE": 0.0743392429794298,
+      "R2": 0.9971291828328547
+    },
+    "satisfaction_model": {
+      "target": "Career_Satisfaction",
+      "features": [
+        "Age",
+        "Gender",
+        "High_School_GPA",
+        "SAT_Score",
+        "University_GPA",
+        "Field_of_Study",
+        "Internships_Completed",
+        "Projects_Completed",
+        "Certifications",
+        "Soft_Skills_Score",
+        "Networking_Score",
+        "Job_Offers",
+        "Current_Job_Level",
+        "Work_Life_Balance",
+        "Starting_Salary"
+      ],
+      "kind": "regression",
+      "test_rows": 80,
+      "MAE": 0.03331458784271289,
+      "RMSE": 0.1408347939048802,
+      "R2": 0.9897289092390102
+    },
+    "placement_model": {
+      "target": "placement_status",
+      "features": [
+        "age",
+        "gender",
+        "degree",
+        "stream",
+        "college_name",
+        "gpa",
+        "years_of_experience"
+      ],
+      "kind": "classification",
+      "test_rows": 140,
+      "accuracy": 0.9785714285714285,
+      "precision_weighted": 0.9784099378881989,
+      "recall_weighted": 0.9785714285714285,
+      "f1_weighted": 0.9784081318116766
+    }
+  }
+}
